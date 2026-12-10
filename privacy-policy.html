@@ -22,13 +22,13 @@
 <body>
 <main>
 <h1>Loot Trove Privacy Policy</h1>
-<p class="muted">Effective date: 6 December 2026</p>
+<p class="muted">Effective date: 10 December 2026</p>
 
 <p>This Privacy Policy explains how <strong>Twisty Toad</strong> ("we", "us") handles information in the mobile game <strong>Loot Trove</strong> (the "App", package <code>com.twistytoad.loottrove</code>) on Android. By using the App you agree to this policy.</p>
 
 <h2>1. Information we collect</h2>
 <p>We do not ask you to create an account with us, and we do not collect your name, email address, phone number, contacts, photos or precise location.</p>
-<p>Your game progress (for example coins, Adventure progress, sound and language settings and tutorial status) is stored <strong>only on your device</strong>. It is deleted when you uninstall the App or clear its data.</p>
+<p>Your game progress (for example coins, Adventure progress, music, sound and language settings and tutorial status) is stored <strong>only on your device</strong>. It is deleted when you uninstall the App or clear its data.</p>
 <p>The App uses the third-party services listed below. They may collect some information automatically, as described in each section.</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
@@ -45,8 +45,8 @@
 <h3>Firebase Analytics</h3>
 <p>Collects anonymous usage information, such as:</p>
 <ul>
-  <li>Game events: matches started and finished, tutorial progress, Adventure levels started, finished or skipped, use of the IDEA/UNDO helpers, coins earned and spent, rewarded and interstitial ads shown</li>
-  <li>Settings: chosen language, sound on/off, bot difficulty level and Adventure rank</li>
+  <li>Game events: matches started and finished, tutorial progress, Adventure missions started, finished or skipped, the bot strength used in a match, use of the IDEA/UNDO helpers, coins earned and spent, rewarded and interstitial ads shown</li>
+  <li>Settings and progress: chosen language, music and sound on/off, and Adventure rank</li>
   <li>An app instance ID, the Android Advertising ID (where allowed), device model, operating system version, app version, country/region (from IP address) and session length</li>
 </ul>
 <h3>Firebase Crashlytics</h3>
@@ -55,13 +55,24 @@
 <p>The App downloads game settings (for example coin rewards and how often ads appear) from Firebase. To do this, a Firebase installation ID and basic app/device information are sent to Google.</p>
 <p>Learn more: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
-<h2>4. Google Play Games Services</h2>
+<h2>4. Device permissions</h2>
+<p>The App does not ask you for any permission while you play. The permissions below are declared by the Google services the App uses, and Google Play lists them on the App's page:</p>
+<table>
+<tr><th>Permission</th><th>Added by</th><th>Why</th></tr>
+<tr><td>Internet and network state</td><td>Google Mobile Ads, Firebase</td><td>To load ads, send analytics and crash reports, and download remote settings</td></tr>
+<tr><td>Advertising ID</td><td>Google Mobile Ads, Firebase</td><td>To show and measure ads, as described in section 2</td></tr>
+<tr><td>Run in the background, keep the device awake, start at boot, foreground service</td><td>Firebase (Android WorkManager)</td><td>To send waiting analytics and crash reports later if the device was offline</td></tr>
+<tr><td>Approximate location, Bluetooth, Wi-Fi state, change Wi-Fi state</td><td>Google Play Games plugin (Nearby Connections)</td><td>The plugin declares these for nearby multiplayer. <strong>The App has no nearby multiplayer and does not read your location, Bluetooth or Wi-Fi data.</strong></td></tr>
+</table>
+<p>The App does not access your precise location, camera, microphone, contacts, photos or files. If a future update removes unused permissions, we will update this list.</p>
+
+<h2>5. Google Play Games Services</h2>
 <p>The App may sign you in to <strong>Google Play Games</strong> automatically if you already use it on your device. Sign-in is handled by Google; the App only receives your Play Games player ID, which is used inside the App and is not stored on our servers. Your Play Games profile and activity are managed by Google under the Google Privacy Policy. You can manage or turn off Play Games in the Google Play Games app.</p>
 
-<h2>5. Ratings (Google Play In-App Review)</h2>
+<h2>6. Ratings (Google Play In-App Review)</h2>
 <p>The App may ask you to rate it using Google Play's in-app review screen. Your rating and review are sent directly to Google Play; we do not receive them through the App.</p>
 
-<h2>6. How information is used</h2>
+<h2>7. How information is used</h2>
 <p>Information collected by these services is used to:</p>
 <ul>
   <li>Show ads, limit how often you see them, measure their performance and prevent fraud</li>
@@ -71,7 +82,7 @@
 </ul>
 <p>We do not sell your personal information. We do not use analytics or crash data to identify you personally.</p>
 
-<h2>7. Third-party privacy policies</h2>
+<h2>8. Third-party privacy policies</h2>
 <p>All the services above are provided by Google and process data under Google's own policies:</p>
 <ul>
   <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
@@ -80,30 +91,30 @@
   <li><a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
 </ul>
 
-<h2>8. Consent and your choices</h2>
+<h2>9. Consent and your choices</h2>
 <ul>
-  <li>If you are in the European Economic Area, the United Kingdom, Switzerland or another region that requires it, the App shows a consent form (Google User Messaging Platform) before ads are personalized. You can choose personalized or non-personalized ads.</li>
+  <li>If you are in the European Economic Area, the United Kingdom, Switzerland or another region that requires it, the App shows a consent form (Google User Messaging Platform) before ads are personalized. You can choose personalized or non-personalized ads, and change your choice at any time with the <strong>Privacy Settings</strong> button in the App's Settings.</li>
   <li>You can reset your Advertising ID or opt out of personalized ads at any time in your Android settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</li>
   <li>Rewarded ads are always optional. You choose when to watch one.</li>
   <li>You can stop all data collection by the App by uninstalling it.</li>
 </ul>
 
-<h2>9. Children's privacy</h2>
+<h2>10. Children's privacy</h2>
 <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the App, contact us and we will take appropriate steps.</p>
 
-<h2>10. Data retention and deletion</h2>
+<h2>11. Data retention and deletion</h2>
 <p>We do not run our own servers for the App. Game progress stays on your device until you uninstall the App or clear its data. Data collected by Google services is kept according to Google's retention policies: Firebase Analytics data is kept for up to 14 months, and Crashlytics crash reports for up to 90 days. To ask for deletion of analytics or crash data linked to your device, contact us (see below) and we will request it through Firebase.</p>
 
-<h2>11. Security</h2>
+<h2>12. Security</h2>
 <p>Data sent by these services is transmitted using encryption (HTTPS). No method of transmission or storage is completely secure, but we use reputable providers to protect it.</p>
 
-<h2>12. Your rights</h2>
+<h2>13. Your rights</h2>
 <p>Depending on where you live (for example under the GDPR or CCPA), you may have rights to access, correct or delete your personal data, or to object to its processing. Because we do not hold personal data on our own servers, many requests are best handled through your device settings and your Google account. You can still contact us and we will help.</p>
 
-<h2>13. Changes to this policy</h2>
+<h2>14. Changes to this policy</h2>
 <p>We may update this policy from time to time. Changes are posted on this page with a new effective date.</p>
 
-<h2>14. Contact us</h2>
+<h2>15. Contact us</h2>
 <p>If you have questions about this Privacy Policy, email us at <a href="mailto:support.twistytoad@gmail.com">support.twistytoad@gmail.com</a>.</p>
 </main>
 </body>
